@@ -1,0 +1,28 @@
+{
+  "version": "5.7.0",
+  "publishedAt": "2026-12-29",
+  "notes": [
+    "Les mises à jour automatiques via GitHub sont activées : l'application vérifie toute seule, au lancement, si une nouvelle version est publiée sur le dépôt GitHub de l'optimiseur.",
+    "Quand une nouvelle version sort, un bandeau discret s'affiche avec son numéro, sa date et le bouton « Voir les nouveautés » pour lire le patch note en français simple avant d'installer.",
+    "Un seul appui sur « Mettre à jour maintenant » télécharge la nouvelle version, vérifie son empreinte de sécurité (SHA-256) et remplace l'ancien fichier au même endroit. Tes personnages, budgets, cases cochées et réglages sont conservés.",
+    "Rien à configurer et aucune adresse à coller : l'adresse de mise à jour est intégrée à l'application. Le bouton « Vérifier les mises à jour » dans l'onglet Aide reste disponible à tout moment.",
+    "Si tu as encore une version 5.6 ou plus ancienne, colle une seule fois l'adresse de mise à jour dans son onglet Aide (elle est écrite dans le LISEZ-MOI) : elle détectera alors cette version 5.7 et te proposera de l'installer en un appui."
+  ],
+  "patchNote": {
+    "version": "5.7.0",
+    "date": "29 décembre 2026",
+    "title": "Mises à jour automatiques via GitHub",
+    "nouveautes": [
+      "Les mises à jour automatiques via GitHub sont activées : l'application vérifie toute seule, au lancement, si une nouvelle version est publiée sur le dépôt GitHub de l'optimiseur.",
+      "Quand une nouvelle version sort, un bandeau discret s'affiche avec son numéro, sa date et le bouton « Voir les nouveautés » pour lire le patch note en français simple avant d'installer.",
+      "Un seul appui sur « Mettre à jour maintenant » télécharge la nouvelle version, vérifie son empreinte de sécurité (SHA-256) et remplace l'ancien fichier au même endroit. Tes personnages, budgets, cases cochées et réglages sont conservés."
+    ],
+    "corrections": [],
+    "ameliorations": [
+      "Rien à configurer et aucune adresse à coller : l'adresse de mise à jour est intégrée à l'application. Le bouton « Vérifier les mises à jour » dans l'onglet Aide reste disponible à tout moment.",
+      "Si tu as encore une version 5.6 ou plus ancienne, colle une seule fois l'adresse de mise à jour dans son onglet Aide (elle est écrite dans le LISEZ-MOI) : elle détectera alors cette version 5.7 et te proposera de l'installer en un appui."
+    ]
+  },
+  "downloadUrl": "https://raw.githubusercontent.com/Bol2Nouilles/Optimiseur-aion2/main/Optimiseur-AION2.html",
+  "sha256": "faa3a12ef1c8b498ff06d5a7dd489110a9aacdbfa23cccd1cdcb659ace6640a5"
+}
