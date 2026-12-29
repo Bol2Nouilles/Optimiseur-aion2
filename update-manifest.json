@@ -1,28 +1,30 @@
 {
-  "version": "5.7.0",
+  "version": "5.8.0",
   "publishedAt": "2026-12-29",
   "notes": [
-    "Les mises à jour automatiques via GitHub sont activées : l'application vérifie toute seule, au lancement, si une nouvelle version est publiée sur le dépôt GitHub de l'optimiseur.",
-    "Quand une nouvelle version sort, un bandeau discret s'affiche avec son numéro, sa date et le bouton « Voir les nouveautés » pour lire le patch note en français simple avant d'installer.",
-    "Un seul appui sur « Mettre à jour maintenant » télécharge la nouvelle version, vérifie son empreinte de sécurité (SHA-256) et remplace l'ancien fichier au même endroit. Tes personnages, budgets, cases cochées et réglages sont conservés.",
-    "Rien à configurer et aucune adresse à coller : l'adresse de mise à jour est intégrée à l'application. Le bouton « Vérifier les mises à jour » dans l'onglet Aide reste disponible à tout moment.",
-    "Si tu as encore une version 5.6 ou plus ancienne, colle une seule fois l'adresse de mise à jour dans son onglet Aide (elle est écrite dans le LISEZ-MOI) : elle détectera alors cette version 5.7 et te proposera de l'installer en un appui."
+    "Bug corrigé : les cristaux Ariel et Marchutan ne restent plus bloqués à l'ancienne valeur (25) quand tu saisis 90 et appuies sur « Actualiser ». Le bouton lit maintenant le nombre réellement affiché dans le champ, et quitter le champ valide ta saisie au lieu de réafficher l'ancien nombre.",
+    "Aucun plafond caché : Ariel, Azphel et Marchutan acceptent de 0 à 232 cristaux. Les plafonds saisonniers affichés dans les notes (Ariel 180, Marchutan 90) sont informatifs seulement et ne limitent jamais ta saisie : 90 est accepté.",
+    "Ta saisie est sauvegardée puis relue pour contrôle : la confirmation dit « sauvegardé pour ce personnage (vérifié) » seulement si la valeur relue est bien celle que tu as tapée. Si la sauvegarde échoue (stockage plein ou bloqué), l'application te le signale au lieu de prétendre que tout va bien.",
+    "Les anciennes données locales (versions 5.6 et 5.7, y compris les nombres enregistrés en texte) sont relues correctement : la copie la plus récemment sauvegardée gagne, sans écrasement par un chargement différé.",
+    "Un clic dans un champ de cristaux sélectionne tout le nombre : taper 90 remplace 25, au lieu de taper à la suite.",
+    "Schéma 15×15, paliers, gains et niveaux d'objet se recalculent avec tous tes cristaux saisis, et la valeur survit au rechargement et au changement d'onglet ou de personnage."
   ],
   "patchNote": {
-    "version": "5.7.0",
+    "version": "5.8.0",
     "date": "29 décembre 2026",
-    "title": "Mises à jour automatiques via GitHub",
-    "nouveautes": [
-      "Les mises à jour automatiques via GitHub sont activées : l'application vérifie toute seule, au lancement, si une nouvelle version est publiée sur le dépôt GitHub de l'optimiseur.",
-      "Quand une nouvelle version sort, un bandeau discret s'affiche avec son numéro, sa date et le bouton « Voir les nouveautés » pour lire le patch note en français simple avant d'installer.",
-      "Un seul appui sur « Mettre à jour maintenant » télécharge la nouvelle version, vérifie son empreinte de sécurité (SHA-256) et remplace l'ancien fichier au même endroit. Tes personnages, budgets, cases cochées et réglages sont conservés."
+    "title": "Cristaux Ariel et Marchutan : 90 enfin acceptés, plus de retour à 25",
+    "nouveautes": [],
+    "corrections": [
+      "Bug corrigé : les cristaux Ariel et Marchutan ne restent plus bloqués à l'ancienne valeur (25) quand tu saisis 90 et appuies sur « Actualiser ». Le bouton lit maintenant le nombre réellement affiché dans le champ, et quitter le champ valide ta saisie au lieu de réafficher l'ancien nombre.",
+      "Aucun plafond caché : Ariel, Azphel et Marchutan acceptent de 0 à 232 cristaux. Les plafonds saisonniers affichés dans les notes (Ariel 180, Marchutan 90) sont informatifs seulement et ne limitent jamais ta saisie : 90 est accepté.",
+      "Ta saisie est sauvegardée puis relue pour contrôle : la confirmation dit « sauvegardé pour ce personnage (vérifié) » seulement si la valeur relue est bien celle que tu as tapée. Si la sauvegarde échoue (stockage plein ou bloqué), l'application te le signale au lieu de prétendre que tout va bien.",
+      "Les anciennes données locales (versions 5.6 et 5.7, y compris les nombres enregistrés en texte) sont relues correctement : la copie la plus récemment sauvegardée gagne, sans écrasement par un chargement différé."
     ],
-    "corrections": [],
     "ameliorations": [
-      "Rien à configurer et aucune adresse à coller : l'adresse de mise à jour est intégrée à l'application. Le bouton « Vérifier les mises à jour » dans l'onglet Aide reste disponible à tout moment.",
-      "Si tu as encore une version 5.6 ou plus ancienne, colle une seule fois l'adresse de mise à jour dans son onglet Aide (elle est écrite dans le LISEZ-MOI) : elle détectera alors cette version 5.7 et te proposera de l'installer en un appui."
+      "Un clic dans un champ de cristaux sélectionne tout le nombre : taper 90 remplace 25, au lieu de taper à la suite.",
+      "Schéma 15×15, paliers, gains et niveaux d'objet se recalculent avec tous tes cristaux saisis, et la valeur survit au rechargement et au changement d'onglet ou de personnage."
     ]
   },
   "downloadUrl": "https://raw.githubusercontent.com/Bol2Nouilles/Optimiseur-aion2/main/Optimiseur-AION2.html",
-  "sha256": "faa3a12ef1c8b498ff06d5a7dd489110a9aacdbfa23cccd1cdcb659ace6640a5"
+  "sha256": "d26181d72ac7357a4794adcccc7afb65f805118051867c0dc9ab122ad691150f"
 }
