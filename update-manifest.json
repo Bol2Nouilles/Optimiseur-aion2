@@ -1,33 +1,21 @@
 {
-  "version": "5.9.0",
+  "version": "5.10.0",
   "publishedAt": "2026-12-29",
   "notes": [
-    "Tableaux Daevanion complets numérotés : les 7 tableaux sont affichés en entier, à leur vraie taille (Nezekan, Zikel et Vaizel 11×11, Triniel 13×13, Ariel, Azphel et Marchutan 15×15), centre ★, chaque nœud avec sa couleur de grade et son numéro dans le chemin recommandé, jusqu'au tableau rempli (134, 168 ou 232 points).",
-    "Selon tes cristaux saisis : les nœuds à acheter maintenant sont en couleur pleine avec leur numéro, la suite du chemin reste numérotée en atténué. Avec 90 cristaux Ariel, le cumul tombe exactement à 90 ; avec 90 cristaux Marchutan, les 4 coins Boost d'arme sont atteints et la suite continue jusqu'à 232.",
-    "Touche une case pour voir le détail du nœud : stat ou compétence, coût, coût cumulé et position depuis le centre. La liste numérotée complète est sous chaque tableau, séparée en « à acheter avec tes cristaux » et « suite du chemin », avec un bouton zoom pour les petits écrans.",
-    "Toutes les classes : les 4 premiers tableaux portent les compétences de la classe du personnage affiché (22 nœuds par tableau, actives +1 pour 3 points, passives +1 pour 2), Pugiliste inclus, et basculent automatiquement quand tu changes de personnage. Ariel, Azphel et Marchutan sont des stats, identiques pour les 9 classes.",
-    "Ariel : les coins Boost PvE sont à leur vraie place (haut, bas et deux coins), les coins gauche/droite sont la Tolérance PvE ; l'ancien schéma partiel est remplacé par la grille complète vérifiée (152 nœuds, 232 points).",
-    "Les paliers Ariel, Azphel et Marchutan suivent le chemin numéroté affiché (Ariel 52/84/90/124, Marchutan 17/39/62/78/90). Les petits nœuds gris hors route conseillée affichent leur famille de stat quand l'effet exact n'est pas publié, au lieu d'inventer.",
-    "La saisie des cristaux ne change pas : 90 accepté, bouton « Actualiser », sauvegarde vérifiée par personnage."
+    "Tableau Daevanion affiché en entier sans défilement latéral : les 7 tableaux (Nezekan, Zikel et Vaizel 11×11, Triniel 13×13, Ariel, Azphel et Marchutan 15×15) tiennent maintenant dans la largeur de l'écran, sans barre en bas pour défiler sur les côtés. Les cases et les numéros s'adaptent à la largeur disponible, sur PC comme sur petit écran, et toucher une case affiche toujours son détail.",
+    "Le bouton zoom est retiré : il n'est plus nécessaire, le tableau complet numéroté est visible d'un coup d'œil. Rien d'autre ne change : chemins numérotés, cristaux saisis (90 accepté, bouton « Actualiser ») et sauvegarde par personnage sont inchangés."
   ],
   "patchNote": {
-    "version": "5.9.0",
+    "version": "5.10.0",
     "date": "29 décembre 2026",
-    "title": "Tableaux Daevanion complets numérotés, pour les 9 classes",
-    "nouveautes": [
-      "Tableaux Daevanion complets numérotés : les 7 tableaux sont affichés en entier, à leur vraie taille (Nezekan, Zikel et Vaizel 11×11, Triniel 13×13, Ariel, Azphel et Marchutan 15×15), centre ★, chaque nœud avec sa couleur de grade et son numéro dans le chemin recommandé, jusqu'au tableau rempli (134, 168 ou 232 points).",
-      "Selon tes cristaux saisis : les nœuds à acheter maintenant sont en couleur pleine avec leur numéro, la suite du chemin reste numérotée en atténué. Avec 90 cristaux Ariel, le cumul tombe exactement à 90 ; avec 90 cristaux Marchutan, les 4 coins Boost d'arme sont atteints et la suite continue jusqu'à 232.",
-      "Touche une case pour voir le détail du nœud : stat ou compétence, coût, coût cumulé et position depuis le centre. La liste numérotée complète est sous chaque tableau, séparée en « à acheter avec tes cristaux » et « suite du chemin », avec un bouton zoom pour les petits écrans.",
-      "Toutes les classes : les 4 premiers tableaux portent les compétences de la classe du personnage affiché (22 nœuds par tableau, actives +1 pour 3 points, passives +1 pour 2), Pugiliste inclus, et basculent automatiquement quand tu changes de personnage. Ariel, Azphel et Marchutan sont des stats, identiques pour les 9 classes."
-    ],
-    "corrections": [
-      "Ariel : les coins Boost PvE sont à leur vraie place (haut, bas et deux coins), les coins gauche/droite sont la Tolérance PvE ; l'ancien schéma partiel est remplacé par la grille complète vérifiée (152 nœuds, 232 points)."
-    ],
+    "title": "Tableau Daevanion en entier, sans barre de défilement latérale",
+    "nouveautes": [],
+    "corrections": [],
     "ameliorations": [
-      "Les paliers Ariel, Azphel et Marchutan suivent le chemin numéroté affiché (Ariel 52/84/90/124, Marchutan 17/39/62/78/90). Les petits nœuds gris hors route conseillée affichent leur famille de stat quand l'effet exact n'est pas publié, au lieu d'inventer.",
-      "La saisie des cristaux ne change pas : 90 accepté, bouton « Actualiser », sauvegarde vérifiée par personnage."
+      "Tableau Daevanion affiché en entier sans défilement latéral : les 7 tableaux (Nezekan, Zikel et Vaizel 11×11, Triniel 13×13, Ariel, Azphel et Marchutan 15×15) tiennent maintenant dans la largeur de l'écran, sans barre en bas pour défiler sur les côtés. Les cases et les numéros s'adaptent à la largeur disponible, sur PC comme sur petit écran, et toucher une case affiche toujours son détail.",
+      "Le bouton zoom est retiré : il n'est plus nécessaire, le tableau complet numéroté est visible d'un coup d'œil. Rien d'autre ne change : chemins numérotés, cristaux saisis (90 accepté, bouton « Actualiser ») et sauvegarde par personnage sont inchangés."
     ]
   },
   "downloadUrl": "https://raw.githubusercontent.com/Bol2Nouilles/Optimiseur-aion2/main/Optimiseur-AION2.html",
-  "sha256": "08dfa043e184036d810da50c84a09eb5c84b9e0baa9629f7cfe1afaf248d22df"
+  "sha256": "eab4e638d7915b4b8ee27efde3257c80bade184dd8704d08016e2cc28a12d633"
 }
