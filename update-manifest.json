@@ -1,21 +1,28 @@
 {
-  "version": "5.10.0",
-  "publishedAt": "2026-12-29",
+  "version": "6.0.0",
+  "publishedAt": "2026-12-31",
   "notes": [
-    "Tableau Daevanion affiché en entier sans défilement latéral : les 7 tableaux (Nezekan, Zikel et Vaizel 11×11, Triniel 13×13, Ariel, Azphel et Marchutan 15×15) tiennent maintenant dans la largeur de l'écran, sans barre en bas pour défiler sur les côtés. Les cases et les numéros s'adaptent à la largeur disponible, sur PC comme sur petit écran, et toucher une case affiche toujours son détail.",
-    "Le bouton zoom est retiré : il n'est plus nécessaire, le tableau complet numéroté est visible d'un coup d'œil. Rien d'autre ne change : chemins numérotés, cristaux saisis (90 accepté, bouton « Actualiser ») et sauvegarde par personnage sont inchangés."
+    "Nouvel onglet « Lead vocal » : choisis le raid ou l'instance et le boss (Forge abyssale : Ludra — Réacteur, Rahu, Ketu, Ludra de perpétuité — et les instances 5 joueurs), appuie sur « ▶ START » au pull, et l'application annonce les attaques et mécaniques à voix haute en français, comme un raid leader : orbes, orbe rouge, Bingo, lasers, couleurs, bombe de Rahu, sigil de Ketu…",
+    "Deux façons de lead : les gros boutons d'appel instantanés (un appui quand tu vois la mécanique commencer, le plus fiable) ou la séquence guidée qui avance avec « Mécanique suivante » ou la touche Espace, avec chronomètre de combat, annonce suivante affichée, lecture de la préparation avant le pull, annonces personnalisées et réglages de voix (vitesse, volume, test).",
+    "Limite honnête affichée dans l'onglet : le lead vocal est scripté, pas branché sur le jeu — il ne détecte pas tout seul le début d'une mécanique, c'est toi qui déclenches ou recales. La détection automatique en temps réel reste le rôle d'outils tiers type Questlog ou A2Naki.",
+    "Version Windows installable : un seul fichier Optimiseur-AION2-V6-Installation.exe installe l'application (raccourcis Bureau et menu Démarrer, désinstallation via Paramètres Windows) et l'ouvre dans ton navigateur. Tutoriel d'installation en français simple dans l'onglet Aide et dans le ZIP : installer malgré l'avertissement SmartScreen (« Informations complémentaires » puis « Exécuter quand même »), désactivation temporaire de SmartScreen avec réactivation immédiate, exclusions Defender, et le cas du Contrôle intelligent des applications (alors version ZIP sans installation, mêmes fonctions).",
+    "Rien ne change dans les autres onglets : Personnage, Équipement, Stats, Plan, Build, Daevanion, Familiers & Panthéon, Débrief de groupe, Macro, Assistant vocal et Aide sont inchangés, données conservées."
   ],
   "patchNote": {
-    "version": "5.10.0",
-    "date": "29 décembre 2026",
-    "title": "Tableau Daevanion en entier, sans barre de défilement latérale",
-    "nouveautes": [],
+    "version": "6.0.0",
+    "date": "31 décembre 2026",
+    "title": "Application Windows installable + Lead vocal raid et instances",
+    "nouveautes": [
+      "Nouvel onglet « Lead vocal » : choisis le raid ou l'instance et le boss (Forge abyssale : Ludra — Réacteur, Rahu, Ketu, Ludra de perpétuité — et les instances 5 joueurs), appuie sur « ▶ START » au pull, et l'application annonce les attaques et mécaniques à voix haute en français, comme un raid leader : orbes, orbe rouge, Bingo, lasers, couleurs, bombe de Rahu, sigil de Ketu…",
+      "Deux façons de lead : les gros boutons d'appel instantanés (un appui quand tu vois la mécanique commencer, le plus fiable) ou la séquence guidée qui avance avec « Mécanique suivante » ou la touche Espace, avec chronomètre de combat, annonce suivante affichée, lecture de la préparation avant le pull, annonces personnalisées et réglages de voix (vitesse, volume, test).",
+      "Limite honnête affichée dans l'onglet : le lead vocal est scripté, pas branché sur le jeu — il ne détecte pas tout seul le début d'une mécanique, c'est toi qui déclenches ou recales. La détection automatique en temps réel reste le rôle d'outils tiers type Questlog ou A2Naki.",
+      "Version Windows installable : un seul fichier Optimiseur-AION2-V6-Installation.exe installe l'application (raccourcis Bureau et menu Démarrer, désinstallation via Paramètres Windows) et l'ouvre dans ton navigateur. Tutoriel d'installation en français simple dans l'onglet Aide et dans le ZIP : installer malgré l'avertissement SmartScreen (« Informations complémentaires » puis « Exécuter quand même »), désactivation temporaire de SmartScreen avec réactivation immédiate, exclusions Defender, et le cas du Contrôle intelligent des applications (alors version ZIP sans installation, mêmes fonctions)."
+    ],
     "corrections": [],
     "ameliorations": [
-      "Tableau Daevanion affiché en entier sans défilement latéral : les 7 tableaux (Nezekan, Zikel et Vaizel 11×11, Triniel 13×13, Ariel, Azphel et Marchutan 15×15) tiennent maintenant dans la largeur de l'écran, sans barre en bas pour défiler sur les côtés. Les cases et les numéros s'adaptent à la largeur disponible, sur PC comme sur petit écran, et toucher une case affiche toujours son détail.",
-      "Le bouton zoom est retiré : il n'est plus nécessaire, le tableau complet numéroté est visible d'un coup d'œil. Rien d'autre ne change : chemins numérotés, cristaux saisis (90 accepté, bouton « Actualiser ») et sauvegarde par personnage sont inchangés."
+      "Rien ne change dans les autres onglets : Personnage, Équipement, Stats, Plan, Build, Daevanion, Familiers & Panthéon, Débrief de groupe, Macro, Assistant vocal et Aide sont inchangés, données conservées."
     ]
   },
   "downloadUrl": "https://raw.githubusercontent.com/Bol2Nouilles/Optimiseur-aion2/main/Optimiseur-AION2.html",
-  "sha256": "eab4e638d7915b4b8ee27efde3257c80bade184dd8704d08016e2cc28a12d633"
+  "sha256": "7a1f18b554a054ebe61036ba2749fe95245382d2543fe8a7f55fcdd38ce1a0d6"
 }
