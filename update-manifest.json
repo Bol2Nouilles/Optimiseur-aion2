@@ -1,28 +1,28 @@
 {
-  "version": "6.0.0",
+  "version": "6.2.0",
   "publishedAt": "2026-12-31",
   "notes": [
-    "Nouvel onglet « Lead vocal » : choisis le raid ou l'instance et le boss (Forge abyssale : Ludra — Réacteur, Rahu, Ketu, Ludra de perpétuité — et les instances 5 joueurs), appuie sur « ▶ START » au pull, et l'application annonce les attaques et mécaniques à voix haute en français, comme un raid leader : orbes, orbe rouge, Bingo, lasers, couleurs, bombe de Rahu, sigil de Ketu…",
-    "Deux façons de lead : les gros boutons d'appel instantanés (un appui quand tu vois la mécanique commencer, le plus fiable) ou la séquence guidée qui avance avec « Mécanique suivante » ou la touche Espace, avec chronomètre de combat, annonce suivante affichée, lecture de la préparation avant le pull, annonces personnalisées et réglages de voix (vitesse, volume, test).",
-    "Limite honnête affichée dans l'onglet : le lead vocal est scripté, pas branché sur le jeu — il ne détecte pas tout seul le début d'une mécanique, c'est toi qui déclenches ou recales. La détection automatique en temps réel reste le rôle d'outils tiers type Questlog ou A2Naki.",
-    "Version Windows installable : un seul fichier Optimiseur-AION2-V6-Installation.exe installe l'application (raccourcis Bureau et menu Démarrer, désinstallation via Paramètres Windows) et l'ouvre dans ton navigateur. Tutoriel d'installation en français simple dans l'onglet Aide et dans le ZIP : installer malgré l'avertissement SmartScreen (« Informations complémentaires » puis « Exécuter quand même »), désactivation temporaire de SmartScreen avec réactivation immédiate, exclusions Defender, et le cas du Contrôle intelligent des applications (alors version ZIP sans installation, mêmes fonctions).",
-    "Rien ne change dans les autres onglets : Personnage, Équipement, Stats, Plan, Build, Daevanion, Familiers & Panthéon, Débrief de groupe, Macro, Assistant vocal et Aide sont inchangés, données conservées."
+    "Nouveau, en bêta et à tester : le Lead vocal automatique. Un compagnon (plugin du DPS meter A2Tools, qui lit le trafic du jeu via Npcap en lecture passive) détecte le boss et ses casts, et les annonces de mécaniques partent toutes seules à voix haute en français.",
+    "Installation guidée de bout en bout dans l'onglet « Lead vocal », section « Lead vocal automatique (Npcap) » : Npcap, A2Tools, téléchargement du plugin directement depuis l'application (zip généré dans le navigateur), activation du mode développeur et chargement du dossier, avec les libellés exacts des écrans en français et en anglais.",
+    "Le plugin affiche le boss détecté et ses PV, tient le journal des casts du boss en direct, permet d'écrire une annonce par sort (sauvegardée sur ton PC), un mode apprentissage qui annonce chaque sort pour relever les mécaniques, et un export du journal à renvoyer pour préparer les annonces de Ludra et des instances.",
+    "Risque compte dit franchement dans l'onglet : lecture passive comme Questlog, mais NCSoft peut la considérer contraire à ses conditions, jusqu'au bannissement. La table d'annonces démarre vide et rien n'est encore confirmé sur un vrai PC : c'est une bêta.",
+    "Rien ne change dans les autres onglets et le mode Lead vocal scripté reste exactement comme avant, données conservées."
   ],
   "patchNote": {
-    "version": "6.0.0",
+    "version": "6.2.0 bêta",
     "date": "31 décembre 2026",
-    "title": "Application Windows installable + Lead vocal raid et instances",
+    "title": "Lead vocal automatique via Npcap (bêta) : installation guidée dans l'application",
     "nouveautes": [
-      "Nouvel onglet « Lead vocal » : choisis le raid ou l'instance et le boss (Forge abyssale : Ludra — Réacteur, Rahu, Ketu, Ludra de perpétuité — et les instances 5 joueurs), appuie sur « ▶ START » au pull, et l'application annonce les attaques et mécaniques à voix haute en français, comme un raid leader : orbes, orbe rouge, Bingo, lasers, couleurs, bombe de Rahu, sigil de Ketu…",
-      "Deux façons de lead : les gros boutons d'appel instantanés (un appui quand tu vois la mécanique commencer, le plus fiable) ou la séquence guidée qui avance avec « Mécanique suivante » ou la touche Espace, avec chronomètre de combat, annonce suivante affichée, lecture de la préparation avant le pull, annonces personnalisées et réglages de voix (vitesse, volume, test).",
-      "Limite honnête affichée dans l'onglet : le lead vocal est scripté, pas branché sur le jeu — il ne détecte pas tout seul le début d'une mécanique, c'est toi qui déclenches ou recales. La détection automatique en temps réel reste le rôle d'outils tiers type Questlog ou A2Naki.",
-      "Version Windows installable : un seul fichier Optimiseur-AION2-V6-Installation.exe installe l'application (raccourcis Bureau et menu Démarrer, désinstallation via Paramètres Windows) et l'ouvre dans ton navigateur. Tutoriel d'installation en français simple dans l'onglet Aide et dans le ZIP : installer malgré l'avertissement SmartScreen (« Informations complémentaires » puis « Exécuter quand même »), désactivation temporaire de SmartScreen avec réactivation immédiate, exclusions Defender, et le cas du Contrôle intelligent des applications (alors version ZIP sans installation, mêmes fonctions)."
+      "Nouveau, en bêta et à tester : le Lead vocal automatique. Un compagnon (plugin du DPS meter A2Tools, qui lit le trafic du jeu via Npcap en lecture passive) détecte le boss et ses casts, et les annonces de mécaniques partent toutes seules à voix haute en français.",
+      "Installation guidée de bout en bout dans l'onglet « Lead vocal », section « Lead vocal automatique (Npcap) » : Npcap, A2Tools, téléchargement du plugin directement depuis l'application (zip généré dans le navigateur), activation du mode développeur et chargement du dossier, avec les libellés exacts des écrans en français et en anglais.",
+      "Le plugin affiche le boss détecté et ses PV, tient le journal des casts du boss en direct, permet d'écrire une annonce par sort (sauvegardée sur ton PC), un mode apprentissage qui annonce chaque sort pour relever les mécaniques, et un export du journal à renvoyer pour préparer les annonces de Ludra et des instances.",
+      "Risque compte dit franchement dans l'onglet : lecture passive comme Questlog, mais NCSoft peut la considérer contraire à ses conditions, jusqu'au bannissement. La table d'annonces démarre vide et rien n'est encore confirmé sur un vrai PC : c'est une bêta."
     ],
     "corrections": [],
     "ameliorations": [
-      "Rien ne change dans les autres onglets : Personnage, Équipement, Stats, Plan, Build, Daevanion, Familiers & Panthéon, Débrief de groupe, Macro, Assistant vocal et Aide sont inchangés, données conservées."
+      "Rien ne change dans les autres onglets et le mode Lead vocal scripté reste exactement comme avant, données conservées."
     ]
   },
   "downloadUrl": "https://raw.githubusercontent.com/Bol2Nouilles/Optimiseur-aion2/main/Optimiseur-AION2.html",
-  "sha256": "7a1f18b554a054ebe61036ba2749fe95245382d2543fe8a7f55fcdd38ce1a0d6"
+  "sha256": "35894fe4ebd46d9e9b650d493d5d798d86e85587af74f62d893fdf78a914ef60"
 }
